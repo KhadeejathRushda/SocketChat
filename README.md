@@ -1,6 +1,6 @@
 # SocketChat
 
-A real-time group chat application where users can register, log in, send messages instantly, and view previous chat history.
+SocketChat is a full-stack real-time group chat application that allows users to register, log in, send and receive messages instantly, and view previous chat history. Messages are stored in a MySQL database, and Socket.io enables real-time communication between connected users.
 
 ## Project Setup
 
